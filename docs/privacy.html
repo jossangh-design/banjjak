@@ -1,70 +1,95 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>반짝 개인정보 처리방침</title>
+<link rel="icon" type="image/png" href="img/icon.png">
 <style>
-  :root { --ink: #1f2430; --ink2: #5b6270; --line: #e3e7ee; --pri: #2f6fed; --bg: #f5f7fb; }
+  :root { --ink: #0E1F1C; --ink2: #334743; --line: #D4E6E0; --pri: #0F6E5D; --bg: #F5FBF9; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; line-height: 1.75; word-break: keep-all; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
-  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px 28px; margin-top: 16px; }
-  h1 { font-size: 26px; margin: 0; } .sub { color: var(--ink2); margin: 6px 0 0; font-size: 14px; }
-  h2 { font-size: 17px; margin: 0 0 6px; }
-  p { margin: 0; } ul { margin: 6px 0 0; padding-left: 20px; } li { margin: 3px 0; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 20px 64px; }
+  .home { color: var(--pri); font-weight: 700; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.35; margin: 16px 0 4px; }
+  .sub { color: var(--ink2); margin: 0 0 20px; font-size: 14px; }
+  section { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 24px; }
+  h2 { font-size: 19px; margin: 0 0 10px; }
+  p { margin: 0 0 10px; } ul { margin: 0; padding-left: 20px; } li { margin: 6px 0; }
   a { color: var(--pri); }
-  footer { color: var(--ink2); font-size: 13px; margin-top: 28px; text-align: center; }
+  .tw { overflow-x: auto; margin: 4px 0 14px; }
+  table { width: 100%; min-width: 520px; border-collapse: collapse; background: #fff; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; font-weight: 400; }
+  thead th { background: #E9F5F1; font-weight: 700; } tbody th { font-weight: 700; width: 26%; }
 </style>
 </head>
 <body>
 <main>
-  <h1>반짝 개인정보 처리방침</h1>
-  <p class="sub">시행일: 2026년 12월 4일</p>
-
-  <div class="card">
-    <h2>1. 반짝이 다루는 정보</h2>
-    <p>반짝은 선생님 컴퓨터에서 돌아가는 프로그램이에요. 일정·학생 기록 등 반짝에 넣은 자료는 <b>선생님 컴퓨터에만</b> 저장되고, 반짝 개발자나 다른 곳으로 보내지 않아요.</p>
-  </div>
-
-  <div class="card">
-    <h2>2. 구글 캘린더 연결(선택)</h2>
-    <p>선생님이 설정에서 ‘구글로 로그인’을 누른 경우에만 아래 정보를 구글에서 받아요.</p>
-    <ul>
-      <li><b>구글 계정 이메일 주소</b>: 어느 계정으로 연결했는지 화면에 보여 주는 데만 써요.</li>
-      <li><b>반짝이 만든 캘린더(‘반짝 업무’, ‘반짝 학교 일정’)와 그 안의 일정</b>: 반짝 달력과 구글 캘린더의 일정을 서로 맞추는 데만 써요.</li>
-    </ul>
-    <p style="margin-top:8px">반짝은 선생님의 다른 캘린더(개인 일정 등), 메일, 연락처, 드라이브 파일은 볼 수 없어요. 그런 권한을 요청하지 않아요.</p>
-  </div>
-
-  <div class="card">
-    <h2>3. 저장과 보호</h2>
-    <ul>
-      <li>구글 로그인 정보(토큰)는 선생님 컴퓨터에 <b>윈도우 계정 암호화</b>로 저장돼요. 구글 비밀번호는 반짝이 보거나 저장하지 않아요.</li>
-      <li>일정은 선생님 컴퓨터와 선생님 구글 계정 사이에서만 오가요. 반짝 개발자의 서버는 없어요.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>4. 다른 곳에 주지 않아요</h2>
-    <p>구글에서 받은 정보를 다른 사람이나 회사에 팔거나 넘기지 않고, 광고에 쓰지 않아요. 반짝이 구글 API에서 받은 정보를 쓰고 옮기는 방식은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따라요.</p>
-  </div>
-
-  <div class="card">
-    <h2>5. 연결 끊기와 지우기</h2>
-    <ul>
-      <li>반짝 <b>설정 → 달력 동기화 설정 → 연결 끊기</b>를 누르면 컴퓨터에 저장된 구글 로그인 정보가 지워지고 구글 쪽 허용도 거둬요.</li>
-      <li>구글 계정의 <a href="https://myaccount.google.com/connections">연결된 앱</a>에서도 언제든 반짝의 허용을 거둘 수 있어요.</li>
-      <li>‘반짝 업무’, ‘반짝 학교 일정’ 캘린더는 구글 캘린더에서 직접 지울 수 있어요.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>6. 문의</h2>
-    <p>궁금한 점은 <a href="https://github.com/jossangh-design/banjjak/issues">문의 게시판</a>에 남겨 주세요.</p>
-  </div>
-
-  <footer><a href="./">반짝 소개로 돌아가기</a></footer>
+<a class="home" href="./">반짝</a>
+<h1>반짝 개인정보 처리방침</h1>
+<p class="sub">시행일: 2026년 12월 29일</p>
+<p>반짝은 교사가 만든 프로그램이에요. 회원 가입이 없고, 반짝이 운영하는 서버도 없어요. 선생님이 넣은 자료는 선생님 컴퓨터에 저장돼요. 아래의 기능을 쓸 때만 필요한 내용이 밖으로 나가요.</p>
+<section>
+<h2>1. 컴퓨터에 저장하는 것</h2>
+<div class="tw"><table><thead><tr><th>내용</th><th>저장하는 방식</th></tr></thead><tbody>
+<tr><th scope="row">일정, 할 일, 메모, 학생 명부, 출결, 관찰·상담, 평가 기록, 생기부 초안</th><td>윈도우 계정으로 암호화</td></tr>
+<tr><th scope="row">자동 백업(최근 14일)</th><td>윈도우 계정으로 암호화</td></tr>
+<tr><th scope="row">구글 로그인 정보, 선생님이 넣은 AI 연결 키</th><td>윈도우 계정으로 암호화</td></tr>
+<tr><th scope="row">보관함에 넣은 파일, 화면 설정, 학교 이름</th><td>암호화하지 않음</td></tr>
+<tr><th scope="row">내보낸 백업 파일</th><td>선생님이 정한 비밀번호로 암호화</td></tr>
+</tbody></table></div>
+<p>저장된 곳은 설정 › 내 데이터에서 볼 수 있어요. 자료는 선생님이 지울 때까지 남아 있어요.</p>
+</section>
+<section>
+<h2>2. 밖으로 나가는 것</h2>
+<div class="tw"><table><thead><tr><th>쓰는 기능</th><th>받는 곳</th><th>나가는 내용</th></tr></thead><tbody>
+<tr><th scope="row">생기부 초안</th><td>경남GPT 또는 선생님이 연결한 AI</td><td>임시 번호, 평가 결과, 관찰 메모, 선생님이 고른 상담 기록</td></tr>
+<tr><th scope="row">쪽지 정리</th><td>경남GPT 또는 선생님이 연결한 AI</td><td>붙여넣은 글. 화면 캡처는 글자로 바꾼 뒤 글자만</td></tr>
+<tr><th scope="row">구글 캘린더 연결</th><td>구글</td><td>반짝에서 구글과 맞추는 일정의 제목, 날짜, 시간, 내용</td></tr>
+<tr><th scope="row">학교 찾기, 학사일정 가져오기</th><td>나이스, 학교 홈페이지</td><td>찾는 학교 이름, 학교 홈페이지 주소</td></tr>
+<tr><th scope="row">공휴일</th><td>공공데이터포털</td><td>찾는 해와 달</td></tr>
+<tr><th scope="row">날씨, 업데이트, 업무 도움자료</th><td>깃허브</td><td>자료 이름만. 선생님과 학생 정보는 보내지 않음</td></tr>
+<tr><th scope="row">AI 탭</th><td>선생님이 연 AI 사이트</td><td>선생님이 그 사이트에 직접 쓴 내용</td></tr>
+</tbody></table></div>
+<p>인터넷에 연결하면 받는 곳에 컴퓨터의 인터넷 주소가 남을 수 있어요.</p>
+</section>
+<section>
+<h2>3. AI를 쓸 때</h2>
+<ul>
+<li>반짝에 입력된 학교, 학생 이름, 학반은 반짝 안에서만 처리해요. AI에 보내기 전에 가리거나 임시 번호로 바꿔요.</li>
+<li>다만 선생님이 직접 쓴 메모, 상담 기록, 붙여넣은 글에는 개인정보가 들어 있을 수 있어요. 반짝이 모두 찾아 가리지는 못하니, 보내기 전에 살펴 주세요.</li>
+<li>ChatGPT, Gemini, Claude는 선생님이 안내를 읽고 동의한 뒤에만 써요. 보낸 내용은 해외에서 처리될 수 있고, 각 회사의 개인정보 처리방침을 따라요.</li>
+<li>AI를 쓰지 않아도 다른 기능은 그대로 쓸 수 있어요.</li>
+</ul>
+</section>
+<section>
+<h2>4. 구글 캘린더를 연결할 때</h2>
+<ul>
+<li>구글 계정의 메일 주소를 받아 어느 계정으로 연결했는지 보여 주는 데 써요.</li>
+<li>반짝이 만든 캘린더와 그 안의 일정만 읽고 써요. 선생님의 다른 캘린더, 메일, 연락처, 드라이브 파일에는 권한을 요청하지 않아요.</li>
+<li>구글에서 받은 정보를 팔거나 광고에 쓰지 않고, AI에 보내지 않아요.</li>
+<li>구글에서 받은 정보를 쓰고 옮기는 방식은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의 제한적 사용 요건을 따라요.</li>
+</ul>
+</section>
+<section>
+<h2>5. 지우기</h2>
+<ul>
+<li>골라서 지우기: 설정 › 내 데이터 › 정보 선택 삭제</li>
+<li>모두 지우기: 설정 › 내 데이터 › 모든 정보 삭제·초기화. 자동 백업, AI 연결 키, 구글 연결도 함께 지워요.</li>
+<li>내보낸 백업 파일과, 이미 AI나 구글에 보낸 내용은 반짝이 지울 수 없어요. 그곳에서 직접 지워 주세요.</li>
+</ul>
+</section>
+<section>
+<h2>6. 의견과 문의</h2>
+<ul>
+<li>설정 › 정보 › 의견 보내기를 누르면 구글 설문이 열려요. 쓴 내용은 구글을 거쳐 반짝을 만든 교사에게 전달돼요.</li>
+<li>답장을 원해서 적은 메일 주소는 답장에만 쓰고, 답한 뒤 지워요. 학생 이름이나 상담 내용은 적지 말아 주세요.</li>
+</ul>
+</section>
+<section>
+<h2>7. 바뀔 때</h2>
+<p>내용이 바뀌면 이 페이지와 새 버전 안내에 알려요.</p>
+</section>
 </main>
 </body>
 </html>

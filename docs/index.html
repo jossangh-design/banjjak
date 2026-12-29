@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>반짝: 선생님의 빛나는 하루</title>
-  <meta name="description" content="바탕화면에 두고 쓰는 선생님 업무 위젯. 출결·일정·평가·생기부 초안·공문서 점검을 한곳에서." />
+  <title>반짝, 일은 가볍게 하루는 빛나게</title>
+  <meta name="description" content="학교와 교육청 교직원을 위한 바탕화면 업무 위젯. 일정·출결·평가·생기부 초안·공문서 점검을 한곳에서." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="반짝: 선생님의 빛나는 하루" />
+  <meta property="og:title" content="반짝, 일은 가볍게 하루는 빛나게" />
   <meta property="og:description" content="출결·일정·생기부·공문까지, 바탕화면 한 곳에서." />
   <meta property="og:url" content="https://jossangh-design.github.io/banjjak/" />
   <meta property="og:image" content="https://jossangh-design.github.io/banjjak/img/og.jpg" />
@@ -45,7 +45,7 @@
 --ok-ink:    #0D7A5F;
       --ok-bg:     #E7F7F2;
       --ok-bd:     #BCE8DA;
-      --warn-ink:  #B4690E;
+      --warn-ink: #8a5a00;
       --warn-bg:   #FEF6E6;
       --warn-bd:   #F7DFAD;
       --err-ink:   #C82D3D;
@@ -117,26 +117,6 @@
       font-weight: 800;
       color: var(--ink-1);
       letter-spacing: -0.03em;
-    }
-    .brand-colon {
-      width: 7px;
-      height: 15px;
-      flex-shrink: 0;
-      margin: 0 -2px 0 -3px;
-    }
-    .brand-sub {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--brand-800);
-      letter-spacing: -0.01em;
-    }
-    .brand-sub em {
-      font-style: normal;
-      font-weight: 800;
-      color: var(--brand-950);
-      background: linear-gradient(transparent 48%, #FFE46B 48%, #FFE46B 94%, transparent 94%);
-      padding: 0 3px;
-      border-radius: 3px;
     }
     .brand-icon {
       width: 34px;
@@ -1407,6 +1387,7 @@ footer {
       *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       .js .reveal { opacity: 1; transform: none; }
     }
+    @media (max-width: 640px) { .hero h1 { font-size: min(10vw, 42px); } }
   </style>
 </head>
 <body>
@@ -1434,11 +1415,6 @@ footer {
           <circle cx="46.5" cy="45.5" r="3.4" fill="#F2FBF9"/>
         </svg>
         반짝
-        <svg class="brand-colon" viewBox="0 0 8 18" aria-hidden="true">
-          <polygon points="1,2 7,2 4,7" fill="#0D5D4F"/>
-          <polygon points="4,11 7,16 1,16" fill="#0D5D4F"/>
-        </svg>
-        <span class="brand-sub">선생님의 <em>빛나는</em> 하루</span>
       </a>
       <nav class="nav-links">
         <a href="#demoStage">둘러보기</a>
@@ -1446,7 +1422,7 @@ footer {
         <a href="#record">생기부 도우미</a>
         <a href="#install-guide">설치 방법</a>
       </nav>
-      <a href="https://github.com/jossangh-design/banjjak/releases/latest" data-dl="exe" class="btn btn-primary btn-shine">
+      <a href="https://github.com/jossangh-design/banjjak/releases/download/v1.1.0/Banjjak-Setup-v1.1.0.exe" class="btn btn-primary btn-shine">
         <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
         다운로드
       </a>
@@ -1459,17 +1435,17 @@ footer {
         <svg class="spark-dec s1" viewBox="0 0 64 64" aria-hidden="true"><path fill="#F2B705" d="M32 4 C34.5 24 40 29.5 60 32 C40 34.5 34.5 40 32 60 C29.5 40 24 34.5 4 32 C24 29.5 29.5 24 32 4 Z"/></svg>
         <svg class="spark-dec s2" viewBox="0 0 64 64" aria-hidden="true"><path fill="#2AB89E" d="M32 4 C34.5 24 40 29.5 60 32 C40 34.5 34.5 40 32 60 C29.5 40 24 34.5 4 32 C24 29.5 29.5 24 32 4 Z"/></svg>
         <svg class="spark-dec s3" viewBox="0 0 64 64" aria-hidden="true"><path fill="#FFD43B" d="M32 4 C34.5 24 40 29.5 60 32 C40 34.5 34.5 40 32 60 C29.5 40 24 34.5 4 32 C24 29.5 29.5 24 32 4 Z"/></svg>
-        <div class="hero-badge"><span class="badge-dot"></span>Windows 바탕화면 올인원 위젯</div>
-        <h1>수업 준비만 해도 바쁜 하루,<br><span class="accent">학교 업무는 반짝이 먼저 챙깁니다</span></h1>
+        <div class="hero-badge"><span class="badge-dot"></span>학교와 교육청 교직원을 위한 바탕화면 업무 위젯</div>
+        <h1>일은 가볍게,<br><span class="accent">하루는 빛나게</span></h1>
         <p class="hero-desc">출결·일정·생기부·공문까지, 바탕화면 한 곳에서.</p>
         <div class="hero-cta">
-          <a href="https://github.com/jossangh-design/banjjak/releases/latest" data-dl="exe" class="btn btn-primary btn-lg btn-shine">
+          <a href="https://github.com/jossangh-design/banjjak/releases/download/v1.1.0/Banjjak-Setup-v1.1.0.exe" class="btn btn-primary btn-lg btn-shine">
             <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
             설치파일 다운로드
           </a>
         </div>
-        <div class="hero-meta">최신 버전 <span data-ver>v1.0.20</span> · 회원가입 없음 · 기록은 내 PC에만 저장</div>
-        <div class="hero-alt">설치가 막힌 PC라면 <a href="https://github.com/jossangh-design/banjjak/releases/latest" data-dl="zip">압축 파일(zip) 받기</a></div>
+        <div class="hero-meta">최신 버전 <span data-ver>v1.1.0</span> · 회원가입 없음 · 기록은 내 PC에 저장</div>
+        <div class="hero-alt">설치가 막힌 PC라면 <a href="https://github.com/jossangh-design/banjjak/releases/download/v1.1.0/Banjjak-v1.1.0.zip">압축 파일(zip) 받기</a></div>
       </div>
 
     </div>
@@ -1630,7 +1606,7 @@ footer {
     <div class="container">
       <div class="sec-head reveal">
         <h2>학교에서 자주 쓰는 기능<br>반짝에 모두 담았습니다.</h2>
-        <p>매일 반복되는 선생님들의 업무, 반짝이 빈틈없이 도와줍니다.</p>
+        <p>매일 되풀이되는 업무를 반짝이 도와줍니다.</p>
       </div>
 
       <div class="bento">
@@ -1653,10 +1629,10 @@ footer {
               <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
             </div>
             <h3>학사 · 개인일정 한 곳에서</h3>
-            <p>학교 학사일정과 구글 캘린더를 연동해 PC·스마트폰 일정 통합 관리.</p>
+            <p>학사일정과 구글 캘린더를 한 달력에서. 쪽지를 붙여넣으면 AI가 일정과 할 일을 찾아 줍니다.</p>
           </div>
           <div class="b-tags">
-            <span>#학사일정 불러오기</span><span>#구글 캘린더 동기화</span><span>#간단 일정 등록</span>
+            <span>#학사일정 넣기</span><span>#구글 캘린더 동기화</span><span>#쪽지 정리</span>
           </div>
         </article>
 
@@ -1722,7 +1698,7 @@ footer {
         </div>
       </div>
       <ul class="rec-points reveal">
-        <li><strong>쓰던 AI 그대로</strong><span>경남GPT, Claude, ChatGPT, Gemini 가운데 골라 씁니다.</span></li>
+        <li><strong>AI는 골라서</strong><span>경남GPT가 기본이고, Claude, ChatGPT, Gemini는 안내에 동의한 뒤 쓸 수 있습니다.</span></li>
         <li><strong>비슷한 문장은 다르게</strong><span>학생끼리 겹치거나 되풀이되는 표현을 찾아 고쳐 줍니다.</span></li>
         <li><strong>한글 파일로 저장</strong><span>과목별로, 또는 생기부 전체를 한 번에 내려받습니다.</span></li>
       </ul>
@@ -1733,7 +1709,7 @@ footer {
     <div class="container">
       <div class="sec-head reveal">
         <div class="kicker">BEFORE &amp; AFTER</div>
-        <h2>반짝을 쓰고 난 후,<br>선생님의 하루가 달라집니다.</h2>
+        <h2>반짝을 쓰고 난 후,<br>하루가 달라집니다.</h2>
         <p>퇴근 전 내일 뭐 할지 챙겨보는 걱정이 줄어듭니다.</p>
       </div>
 
@@ -1756,7 +1732,7 @@ footer {
             <li><span class="ba-mark">✓</span><strong>PC 켜는 순간 오늘 일정·출결·할 일이 한눈에</strong></li>
             <li><span class="ba-mark">✓</span><strong>미제출 서류·평가 미실시, 반짝이 먼저 자동 알림</strong></li>
             <li><span class="ba-mark">✓</span><strong>평소 기록이 그대로 생기부 초안·한글 파일로</strong></li>
-            <li><span class="ba-mark">✓</span><strong>공문 점검부터 파일 압축까지 내 PC에서 1초 끝</strong></li>
+            <li><span class="ba-mark">✓</span><strong>공문 점검부터 파일 압축까지 내 PC에서 바로</strong></li>
           </ul>
         </div>
       </div>
@@ -1780,9 +1756,9 @@ footer {
         </div>
 
         <div class="catch-card reveal">
-          <span class="catch-idx">02 · 내 PC에만 저장</span>
-          <h3 class="catch-quote">학생 정보는 내 PC에만 저장됩니다.</h3>
-          <p class="catch-desc">암호화해 내 PC에 저장하고, AI 초안을 만들 때는 학생 이름을 가리고 보냅니다.</p>
+          <span class="catch-idx">02 · 내 PC에 저장</span>
+          <h3 class="catch-quote">학생 정보는 내 PC에 저장됩니다.</h3>
+          <p class="catch-desc">학교, 학생 이름, 학반은 반짝 안에서만 처리합니다. AI 기능을 쓸 때만 이름을 가린 내용이 고른 AI로 전달됩니다.</p>
           <div class="catch-points">
             <span>#내 PC에 암호화 저장</span><span>#학생 이름 자동 가림</span>
           </div>
@@ -1799,8 +1775,8 @@ footer {
 
         <div class="catch-card reveal">
           <span class="catch-idx">04 · 자동 업데이트</span>
-          <h3 class="catch-quote">설치 한 번이면 늘 최신 상태.</h3>
-          <p class="catch-desc">회원가입 없이 디지털 서명 검증으로 안전하게 자동 업데이트됩니다.</p>
+          <h3 class="catch-quote">쓰는 중에 갑자기 꺼지지 않습니다.</h3>
+          <p class="catch-desc">새 버전은 저절로 받고, 반짝을 끌 때 바뀝니다. 받은 파일이 진짜인지 확인한 뒤에만 바꿉니다.</p>
           <div class="catch-points">
             <span>#회원가입 없음</span><span>#서명 검증 업데이트</span>
           </div>
@@ -1847,11 +1823,11 @@ footer {
             <circle cx="46.5" cy="45.5" r="3.4" fill="#F2FBF9"/>
           </svg>
           <div>
-            <h2 style="margin:0;">선생님의 빛나는 하루를 응원합니다.</h2>
+            <h2 style="margin:0;">일은 가볍게, 하루는 빛나게.</h2>
           </div>
         </div>
         <div class="cta-right">
-          <a href="https://github.com/jossangh-design/banjjak/releases/latest" data-dl="exe" class="btn btn-white btn-lg btn-shine">
+          <a href="https://github.com/jossangh-design/banjjak/releases/download/v1.1.0/Banjjak-Setup-v1.1.0.exe" class="btn btn-white btn-lg btn-shine">
             <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
             다운로드
           </a>
@@ -1884,7 +1860,7 @@ footer {
                 <path fill="#FFFFFF" d="M46 11 C46.8 16.2 48.8 18.2 54 19 C48.8 19.8 46.8 21.8 46 27 C45.2 21.8 43.2 19.8 38 19 C43.2 18.2 45.2 16.2 46 11 Z"/>
               </svg>
               <div>
-                <strong>Banjjak-Setup-<span data-ver>v1.0.20</span>.exe</strong>
+                <strong>Banjjak-Setup-<span data-ver>v1.1.0</span>.exe</strong>
                 <small>더블 클릭하여 실행</small>
               </div>
             </div>
@@ -1919,7 +1895,7 @@ footer {
             <div>
               <div class="win-title">Windows의 PC 보호</div>
               <div class="win-meta">
-                앱: Banjjak-Setup-<span data-ver>v1.0.20</span>.exe<br>
+                앱: Banjjak-Setup-<span data-ver>v1.1.0</span>.exe<br>
                 게시자: 알 수 없는 게시자
               </div>
             </div>
@@ -1936,10 +1912,10 @@ footer {
           <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
         </div>
         <div>
-          <h4>왜 이런 창이 뜨나요? 보안상 위험한 프로그램이 아닙니다.</h4>
+          <h4>왜 이런 창이 뜨나요?</h4>
           <p>
-            Windows는 대기업 유료 인증서(EV 코드 서명)가 없는 <strong>개인 개발자의 무료 배포 프로그램</strong>을 처음 실행할 때 자동으로 이 확인 창을 띄웁니다.
-            바이러스나 악성코드가 아니며, 반짝은 <strong>기록을 내 PC에만 암호화해 저장</strong>하고 GitHub 공식 릴리스로만 배포합니다. AI 초안을 만들 때만 학생 이름을 가린 내용이 선생님이 고른 AI로 전달됩니다.
+            반짝은 교사가 만들어 무료로 나누는 프로그램이라 서명 인증서가 없습니다. Windows는 이런 프로그램을 처음 실행할 때 확인 창을 띄웁니다.
+            <strong>이 페이지에서 받은 파일인지</strong> 확인한 뒤 실행해 주세요.
           </p>
         </div>
       </div>
@@ -1948,10 +1924,11 @@ footer {
 
 <footer>
     <div class="container foot-inner">
-      <div>반짝: 선생님의 빛나는 하루 · Windows 바탕화면 올인원 위젯</div>
+      <div>반짝 · 교사가 만든 프로그램</div>
       <div class="foot-links">
         <a href="https://github.com/jossangh-design/banjjak/releases/latest" target="_blank" rel="noopener">최신 릴리스</a>
         <a href="privacy.html">개인정보 처리방침</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfPDK3Jwrt0lMv1QGc2U85DGjd_3vRaRgy8Hked_a23bV38dA/viewform" target="_blank" rel="noopener">의견 보내기</a>
       </div>
     </div>
   </footer>
@@ -2079,13 +2056,6 @@ function swapShot(host, name, alt, mobile) {
       swapShot(document.getElementById('recBody'), name, alt, m);
     }));
 
-fetch('https://api.github.com/repos/jossangh-design/banjjak/releases/latest').then(r => r.ok ? r.json() : null).then(r => {
-      if (!r) return;
-      document.querySelectorAll('[data-ver]').forEach(x => { x.textContent = r.tag_name; });
-      const url = re => ((r.assets || []).find(a => re.test(a.name)) || {}).browser_download_url;
-      const to = { exe: url(/^Banjjak-Setup.*\.exe$/), zip: url(/^Banjjak-v.*\.zip$/) };
-      document.querySelectorAll('[data-dl]').forEach(a => { if (to[a.dataset.dl]) a.href = to[a.dataset.dl]; });
-    }).catch(() => {});
 
 (function () {
       const cTimers = [];

@@ -1,7 +1,8 @@
 # 반짝
 
-바탕화면에 두고 쓰는 선생님 업무 위젯 (Windows)
+일은 가볍게, 하루는 빛나게.
 
+학교와 교육청 교직원을 위한 바탕화면 업무 위젯입니다. (Windows)
 일정, 우리 반 출결과 기록, 평가, 생기부 작성, 공문서 점검을 한곳에서 할 수 있습니다.
 
 ## 설치
@@ -11,6 +12,4 @@
 
 ## 내 자료
 
-모든 기록은 내 PC에만 암호화되어 저장되고 밖으로 보내지 않습니다.
-
-[개인정보 처리방침](https://jossangh-design.github.io/banjjak/privacy.html)
+기록은 내 PC에 저장합니다. AI, 구글 캘린더처럼 인터넷을 쓰는 기능은 [개인정보 처리방침](https://jossangh-design.github.io/banjjak/privacy.html)에 적었습니다.
