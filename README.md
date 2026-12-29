@@ -12,4 +12,4 @@
 
 ## 내 자료
 
-기록은 내 PC에 저장합니다. AI, 구글 캘린더처럼 인터넷을 쓰는 기능은 [개인정보 처리방침](https://jossangh-design.github.io/banjjak/privacy.html)에 적었습니다.
+기록은 내 PC에 저장합니다. AI, 구글 캘린더처럼 인터넷을 쓰는 기능은 [개인정보 처리방침](https://banjjakapp.kr/privacy.html)에 적었습니다.
