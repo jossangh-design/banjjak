@@ -1153,27 +1153,6 @@ footer {
       justify-content: space-between;
       box-shadow: 0 8px 20px rgba(0, 103, 184, 0.16);
     }
-    .win-mock.exe-mock {
-      background: #F4F9F7;
-      border: 1px solid var(--border);
-      color: var(--ink-1);
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      box-shadow: none;
-    }
-    .exe-file-box {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: #FFFFFF;
-      border: 1.5px solid var(--brand-500);
-      border-radius: 12px;
-      padding: 12px 16px;
-      box-shadow: 0 6px 16px rgba(15, 110, 93, 0.09);
-    }
-    .exe-file-box strong { display: block; font-size: 13.5px; color: var(--ink-1); }
-    .exe-file-box small { font-size: 11.5px; color: var(--brand-700); font-weight: 700; }
     .win-title {
       font-size: 14.5px;
       font-weight: 800;
@@ -1226,6 +1205,26 @@ footer {
       font-weight: 800;
       box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.35);
     }
+
+    .inst-part { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 14px; font-size: 20px; font-weight: 800; color: var(--brand-950); }
+    .inst-part small { font-size: 14px; font-weight: 500; color: var(--ink-3); }
+    .install-steps + .inst-part { margin-top: 40px; }
+    .win-mock.edge-mock, .win-mock.v3-mock { background: #FFFFFF; color: #1B1B1B; border-color: #D5DBE1; box-shadow: 0 8px 20px rgba(20, 40, 60, 0.10); }
+    .edge-mock .win-title, .v3-mock .win-desc { color: #1B1B1B; }
+    .edge-mock .win-title { font-size: 13.5px; line-height: 1.5; word-break: keep-all; margin-bottom: 10px; }
+    .edge-mock .win-link-focus { color: #1B1B1B; background: #FFF6CC; }
+    .edge-mock .win-btn, .v3-mock .win-btn { background: #FFFFFF; border-color: #C4CBD3; color: #1B1B1B; }
+    .edge-mock .win-btn.del { background: #0067C0; border-color: #0067C0; color: #FFFFFF; }
+    .edge-row { display: flex; align-items: center; gap: 10px; font-size: 12px; line-height: 1.45; }
+    .edge-row > span:first-child { flex: 1; min-width: 0; word-break: keep-all; }
+    .edge-dots { flex-shrink: 0; width: 30px; height: 26px; display: grid; place-items: center; border-radius: 6px; font-weight: 800; letter-spacing: 1px; background: #FFF6CC; border: 2px solid var(--spark); box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.25); }
+    .edge-menu { align-self: flex-end; width: 124px; margin-top: 10px; padding: 5px; border: 1px solid #D5DBE1; border-radius: 8px; box-shadow: 0 6px 14px rgba(20, 40, 60, 0.12); font-size: 12px; }
+    .edge-menu span { display: block; padding: 5px 9px; border-radius: 5px; }
+    .edge-menu .on { font-weight: 800; background: #FFF6CC; border: 2px solid var(--spark); }
+    .win-mock.v3-mock { padding: 0 0 14px; }
+    .v3-bar { background: #FF7300; color: #FFFFFF; font-size: 14.5px; font-weight: 800; padding: 13px 15px; }
+    .v3-mock .win-desc { padding: 12px 15px 0; margin: 0; font-size: 12px; }
+    .v3-mock .win-btns { padding: 0 15px; }
 
 .safe-box {
       background: #FFFFFF;
@@ -1445,6 +1444,7 @@ footer {
           </a>
         </div>
         <div class="hero-meta">최신 버전 <span data-ver>v1.1.1</span> · 회원가입 없음 · 기록은 내 PC에 저장</div>
+        <div class="hero-alt">내려받을 때 창이 뜨면 <a href="#install-guide">설치 방법 보기</a></div>
         <div class="hero-alt">설치가 막힌 PC라면 <a href="https://github.com/jossangh-design/banjjak/releases/download/v1.1.1/Banjjak-v1.1.1.zip">압축 파일(zip) 받기</a></div>
       </div>
 
@@ -1840,36 +1840,84 @@ footer {
     <div class="container">
       <div class="sec-head reveal">
         <div class="kicker">설치 방법 안내</div>
-        <h2><span style="white-space:nowrap">‘Windows의 PC 보호’</span> 창이 뜬다면?</h2>
-        <p>처음이시라면 아래 순서대로 <strong>추가 정보 → 실행</strong>만 누르시면 바로 설치됩니다.</p>
+        <h2>설치할 때 이런 창이 뜬다면?</h2>
+        <p>처음 설치할 때만 나옵니다. 안 뜨는 창은 건너뛰세요.</p>
       </div>
 
+      <h3 class="inst-part">내려받을 때 <small>엣지에서 받으면</small></h3>
       <div class="install-steps">
-        
         <div class="inst-card reveal">
           <div>
-            <span class="inst-step-badge">STEP 01</span>
-            <h3>설치 파일 실행</h3>
-            <p>내려받은 반짝 설치 파일(.exe)을 더블 클릭해 실행합니다.</p>
+            <span class="inst-step-badge">1</span>
+            <h3>점 세 개 → 유지</h3>
+            <p>다운로드 목록의 파일에 마우스를 올리고 <strong>점 세 개</strong>, <strong>유지</strong>를 누릅니다.</p>
           </div>
-          <div class="win-mock exe-mock">
-            <div class="exe-file-box">
-              <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
-                <rect width="64" height="64" rx="14" fill="url(#bjIconBg)"/>
-                <path fill="#FFFDF2" d="M27 14 C28.6 26.8 33.2 31.4 46 33 C33.2 34.6 28.6 39.2 27 52 C25.4 39.2 20.8 34.6 8 33 C20.8 31.4 25.4 26.8 27 14 Z"/>
-                <path fill="#FFFFFF" d="M46 11 C46.8 16.2 48.8 18.2 54 19 C48.8 19.8 46.8 21.8 46 27 C45.2 21.8 43.2 19.8 38 19 C43.2 18.2 45.2 16.2 46 11 Z"/>
-              </svg>
-              <div>
-                <strong>Banjjak-Setup-<span data-ver>v1.1.1</span>.exe</strong>
-                <small>더블 클릭하여 실행</small>
-              </div>
+          <div class="win-mock edge-mock">
+            <div class="edge-row"><span>Banjjak-Setup-<span data-ver>v1.1.1</span>.exe은(는) 일반적으로 다운로드되지 않습니다.</span><span class="edge-dots">···</span></div>
+            <div class="edge-menu"><span>삭제</span><span class="on">유지</span></div>
+          </div>
+        </div>
+
+        <div class="inst-card reveal">
+          <div>
+            <span class="inst-step-badge">2</span>
+            <h3>‘자세히 표시’ 클릭</h3>
+            <p>파란 삭제 버튼 말고 <strong>자세히 표시</strong>를 누릅니다.</p>
+          </div>
+          <div class="win-mock edge-mock">
+            <div>
+              <div class="win-title">열기 전에 Banjjak-Setup-<span data-ver>v1.1.1</span>.exe을(를) 신뢰할 수 있는지 확인합니다.</div>
+              <span class="win-link-focus">자세히 표시</span>
+            </div>
+            <div class="win-btns">
+              <span class="win-btn del">삭제</span>
+              <span class="win-btn">취소</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="inst-card reveal">
+          <div>
+            <span class="inst-step-badge">3</span>
+            <h3>‘그래도 계속’ 클릭</h3>
+            <p><strong>그래도 계속</strong>을 누르면 파일이 받아집니다.</p>
+          </div>
+          <div class="win-mock edge-mock">
+            <div>
+              <div class="win-title">열기 전에 Banjjak-Setup-<span data-ver>v1.1.1</span>.exe을(를) 신뢰할 수 있는지 확인합니다.</div>
+              <span class="win-link-focus">그래도 계속</span>
+            </div>
+            <div class="win-btns">
+              <span class="win-btn del">삭제</span>
+              <span class="win-btn">취소</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="inst-part">실행할 때 <small>받은 파일을 더블 클릭하면</small></h3>
+      <div class="install-steps">
+        <div class="inst-card reveal">
+          <div>
+            <span class="inst-step-badge">1</span>
+            <h3>V3 검사는 기다리기</h3>
+            <p>V3가 있는 PC에서만 나옵니다. <strong>최대 3분</strong> 정도 걸립니다.</p>
+          </div>
+          <div class="win-mock v3-mock">
+            <div>
+              <div class="v3-bar">앱 격리 검사 중</div>
+              <div class="win-desc">다운로드 파일에 대해 앱 격리 검사를 진행하고 있습니다. 검사는 최대 3분 정도 소요될 수 있습니다.</div>
+            </div>
+            <div class="win-btns">
+              <span class="win-btn">검사 중지</span>
+              <span class="win-btn">확인</span>
             </div>
           </div>
         </div>
 
 <div class="inst-card reveal">
           <div>
-            <span class="inst-step-badge">STEP 02</span>
+            <span class="inst-step-badge">2</span>
             <h3>‘추가 정보’ 클릭</h3>
             <p>파란색 보호 창이 뜨면 왼쪽의 <strong>추가 정보</strong> 글자를 눌러주세요.</p>
           </div>
@@ -1887,7 +1935,7 @@ footer {
 
 <div class="inst-card reveal">
           <div>
-            <span class="inst-step-badge">STEP 03</span>
+            <span class="inst-step-badge">3</span>
             <h3>‘실행’ 버튼 클릭</h3>
             <p>아래에 나타난 <strong>실행</strong> 버튼을 누르면 반짝 설치가 시작됩니다.</p>
           </div>
@@ -1914,7 +1962,7 @@ footer {
         <div>
           <h4>왜 이런 창이 뜨나요?</h4>
           <p>
-            반짝은 교사가 만들어 무료로 나누는 프로그램이라 서명 인증서가 없습니다. Windows는 이런 프로그램을 처음 실행할 때 확인 창을 띄웁니다.
+            반짝은 교사가 만들어 무료로 나누는 프로그램이라 서명 인증서가 없습니다. 브라우저와 백신, Windows는 이런 프로그램을 처음 보면 확인 창을 띄웁니다.
             <strong>이 페이지에서 받은 파일인지</strong> 확인한 뒤 실행해 주세요.
           </p>
         </div>
